@@ -165,7 +165,7 @@ export const getStaticProps: GetStaticProps<ExtensionsListProps> = async () => {
         };
       });
 
-    // Filter out SpeedRunEthereum challenges extensions
+    // Filter out Speedrun Ethereum challenges extensions
     const curatedExtensionsFiltered = curatedExtensions.filter(
       ext => !ext.github.startsWith("https://github.com/scaffold-eth/se-2-challenges"),
     );
